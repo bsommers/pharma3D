@@ -31,14 +31,15 @@ static func build(level_id: String, length_px: float) -> Node3D:
 
 ## Fades foreground pillars that sit between the camera and a focus point (usually the player), alpha `low`.
 ## Call once per frame; cheap (a handful of pillars).
-static func update_foreground(stage: Node3D, cam_pos: Vector3, focus: Vector3, low := 0.28, dt := 1.0 / 60.0) -> void:
+## Pillars rest at `rest` alpha (a soft foreground silhouette) and fade to `low` when they cover the focus.
+static func update_foreground(stage: Node3D, cam_pos: Vector3, focus: Vector3, low := 0.18, dt := 1.0 / 60.0, rest := 0.7) -> void:
 	for p in stage.get_tree().get_nodes_in_group("stage_foreground") if stage.is_inside_tree() else []:
 		if not stage.is_ancestor_of(p):
 			continue
 		var pz: float = p.global_position.z
 		var t := (cam_pos.z - pz) / maxf(0.01, cam_pos.z - focus.z)
 		var x_on_line := cam_pos.x + (focus.x - cam_pos.x) * t
-		var target := low if absf(x_on_line - p.global_position.x) < 1.1 else 1.0
+		var target := low if absf(x_on_line - p.global_position.x) < 1.8 else rest
 		for mi in p.get_children():
 			var m := (mi as MeshInstance3D).material_override as StandardMaterial3D
 			if m:

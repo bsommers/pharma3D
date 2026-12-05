@@ -48,6 +48,7 @@ func _ready() -> void:
 	pause_menu.restart.connect(func(): start_level(level_id))
 	pause_menu.quit_to_title.connect(_to_title)
 	title = TitleMenu.new()
+	title.show_backdrop = false   # the live 3D title scene (Renderer3D.show_title) is the backdrop
 	add_child(title)
 	title.start_level.connect(start_level)
 	title.quit.connect(func(): get_tree().quit())
@@ -84,8 +85,9 @@ func _setup_input() -> void:
 func _to_title() -> void:
 	playing = false
 	get_tree().paused = false
-	renderer.clear()
 	hud.visible = false
+	renderer.show_title(BrawlLevels.get_level("l01-pharmacy"))
+	title.show_backdrop = false
 	title.refresh()
 	title.open("main")
 	audio.set_music("title")
@@ -108,6 +110,7 @@ func start_level(id: String) -> void:
 	bot = BrawlBot.create(1.0, seed) if args.has("bot") else null
 	title.close()
 	get_tree().paused = false
+	renderer.hide_title()
 	renderer.load_level(level)
 	hud.visible = true
 	hud.reset()
@@ -146,7 +149,11 @@ func _unhandled_input(e: InputEvent) -> void:
 
 
 func _process(delta: float) -> void:
-	if not playing or get_tree().paused:
+	if not playing:
+		renderer.title_tick(delta)
+		_title_shot()
+		return
+	if get_tree().paused:
 		return
 	var max_steps := int(args.get("fast", "5"))
 	acc = minf(acc + delta * (float(max_steps) if args.has("fast") else 1.0), DT * max_steps)
@@ -200,3 +207,20 @@ func _won_or_lost_for(_snap: Dictionary) -> bool:
 
 func snapshot_t(snap: Dictionary) -> String:
 	return "%.1f" % float(snap.get("t", 0.0))
+
+
+var _title_frames := 0
+
+
+## --shot on the title screen (no --level/--autostart): save after --shot-at seconds of title time.
+func _title_shot() -> void:
+	if not args.has("shot") or args.has("level") or args.has("autostart"):
+		return
+	_title_frames += 1
+	if _title_frames == int(maxf(float(args.get("shot-at", "2")), 0.2) * 60.0):
+		await RenderingServer.frame_post_draw
+		var img := get_viewport().get_texture().get_image()
+		DirAccess.make_dir_recursive_absolute(String(args.shot).get_base_dir())
+		img.save_png(args.shot)
+		print("shot ", args.shot, " (title)")
+		get_tree().quit()

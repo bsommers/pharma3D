@@ -378,23 +378,23 @@ static func pillars(root: Node3D, L: float, color: Color) -> void:
 		p.add_to_group("stage_foreground")
 		var col_mi := MeshInstance3D.new()
 		var bm := BoxMesh.new()
-		bm.size = Vector3(0.45, 9.0, 0.45)
+		bm.size = Vector3(0.28, 9.0, 0.28)
 		col_mi.mesh = bm
 		col_mi.position.y = 4.5
 		col_mi.material_override = _fade_mat(color)
 		p.add_child(col_mi)
 		var guard := MeshInstance3D.new()
 		var gm := CylinderMesh.new()
-		gm.top_radius = 0.38
-		gm.bottom_radius = 0.38
-		gm.height = 1.1
+		gm.top_radius = 0.22
+		gm.bottom_radius = 0.22
+		gm.height = 0.6
 		gm.radial_segments = 12
 		guard.mesh = gm
-		guard.position.y = 0.55
-		guard.material_override = _fade_mat(Color("#f2c21a"))
+		guard.position.y = 0.3
+		guard.material_override = _fade_mat(Color("#b8962a"))
 		p.add_child(guard)
 		fg.add_child(p)
-		x += 11.0
+		x += 16.0
 
 
 static func _fade_mat(c: Color) -> StandardMaterial3D:

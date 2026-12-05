@@ -115,7 +115,7 @@ func sync(snap: Dictionary, dt: float) -> void:
 	if fill:
 		fill.position = Vector3(camera.position.x, 3.2, 7.0)
 	if stage and stage.is_inside_tree():
-		STAGE_INDEX.update_foreground(stage, camera.global_position, player_view.global_position + Vector3(0, 1, 0), 0.28, dt)
+		STAGE_INDEX.update_foreground(stage, camera.global_position, player_view.global_position + Vector3(0, 1, 0), 0.18, dt)
 
 
 func _sync_actors(list: Array, t: float, dt: float) -> void:
@@ -259,3 +259,63 @@ func _step_fx(dt: float) -> void:
 			continue
 		f[0].scale = Vector3.ONE * f[3] * (0.3 + k)
 		(f[0].material_override as StandardMaterial3D).albedo_color.a = 1.0 - k
+
+
+# ---------------------------------------------------------------- title backdrop
+## A posed cast on a real stage with a slow drifting camera, drawn behind the title menu.
+const TITLE_CAST := [
+	# id, x offset px, z px, face, pose cycle. The menu panel covers about +/-170 px around x0, so the cast frames it.
+	["ned", -300, 250, 1, ["idle", "attack1", "attack2", "attack3", "idle", "throw", "idle", "taunt"]],
+	["super-colby", -470, 160, 1, ["taunt"]],
+	["lady-melanie", -580, 70, 1, ["idle"]],
+	["cujo", 300, 220, -1, ["idle"]],
+	["tripper-dipper", 470, 140, -1, ["taunt"]],
+	["pete", 330, 40, -1, ["taunt"]],
+	["rat-grunt", 560, 30, -1, ["walk"]],
+]
+var _title := false
+var _title_t := 0.0
+var _title_x0 := 2200.0
+
+
+func show_title(level: Dictionary, x0_px := 2200.0) -> void:
+	load_level(level)
+	_title = true
+	_title_t = 0.0
+	_title_x0 = x0_px
+	for i in TITLE_CAST.size():
+		var c: Array = TITLE_CAST[i]
+		var v := ActorView.new().setup(String(c[0]))
+		add_child(v)
+		actors["title-%d" % i] = v
+
+
+func hide_title() -> void:
+	_title = false
+
+
+func title_tick(dt: float) -> void:
+	if not _title:
+		return
+	_title_t += dt
+	var t := _title_t
+	for i in TITLE_CAST.size():
+		var c: Array = TITLE_CAST[i]
+		var v: ActorView = actors.get("title-%d" % i)
+		if v == null:
+			continue
+		var cycle: Array = c[4]
+		var slot := int(t / 0.9) % cycle.size()
+		var phase := fmod(t / 0.9, 1.0)
+		var walk_dx := 0.0
+		if String(cycle[0]) == "walk":
+			walk_dx = sin(t * 0.6) * 60.0
+		v.sync({"x": _title_x0 + float(c[1]) + walk_dx, "y": 0.0, "z": float(c[2]), "face": c[3],
+			"pose": cycle[slot], "phase": phase, "flash": 0}, t + i * 0.37, dt)
+	var xm := _title_x0 * WorldMap.SX
+	var eye := Vector3(xm + sin(t * 0.12) * 0.8, 2.2 + sin(t * 0.09) * 0.2, 3.0 + 8.4)
+	camera.look_at_from_position(eye, Vector3(xm + sin(t * 0.12) * 0.3, 1.0, 2.6), Vector3.UP)
+	var fill := get_node_or_null("lane_fill")
+	if fill:
+		fill.position = Vector3(xm, 3.2, 7.0)
+	_step_fx(dt)
