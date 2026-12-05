@@ -18,5 +18,6 @@
 - nothing running.
 
 ## Next
-1. Foreground pillars too big/loud since camera moved closer; 3D title backdrop; listen-test audio.
-2. qa agent (p3): contact sheet, README, docs. Ask user before first git commit.
+- Committed c367c18 + 86de2ff (pillars slimmed, 3D title backdrop). 2026-12-05: launched windowed for the user to play (`tools/godot.sh --path .`, Vulkan Forward+).
+1. Listen-test audio; collect the user's playtest feedback.
+2. qa agent (p3): contact sheet, README, docs. No remote yet.
