@@ -1,0 +1,205 @@
+{
+  "id": "l09-product-demos",
+  "title": "Product Demo Alley",
+  "subtitle": "Level 9: Blend or be blended",
+  "order": 9,
+  "stage": "l09-product-demos",
+  "music": "l09-product-demos",
+  "length": 6300,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "This blender can pulverize a phone. I tested it on Tripper Dipper."
+    },
+    {
+      "who": "tripper-dipper",
+      "text": "Smoothie... smoothie... all must... smoothie..."
+    }
+  ],
+  "outro": [
+    {
+      "who": "tripper-dipper",
+      "text": "Whoa. Why am I wet? Did I miss the infomercial?"
+    },
+    {
+      "who": "ned",
+      "text": "Tripper Dipper joins up! His ring-beam sweeps the whole lane."
+    }
+  ],
+  "props": [
+    {
+      "kind": "display-tv",
+      "x": 500,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "sample-table",
+      "x": 1000,
+      "z": 200,
+      "drop": "coffee"
+    },
+    {
+      "kind": "display-tv",
+      "x": 1600,
+      "z": 150,
+      "drop": "pills"
+    },
+    {
+      "kind": "sample-table",
+      "x": 2200,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 2800,
+      "z": 210
+    },
+    {
+      "kind": "display-tv",
+      "x": 3400,
+      "z": 130,
+      "drop": "cash"
+    },
+    {
+      "kind": "sample-table",
+      "x": 4000,
+      "z": 170,
+      "drop": "chicken"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1200,
+      "z": 150
+    },
+    {
+      "kind": "cape",
+      "x": 2500,
+      "z": 200
+    },
+    {
+      "kind": "pills",
+      "x": 3700,
+      "z": 120
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "demo-dan",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "impatient-patient",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "sample-hog",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "demo-dan",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 2300,
+      "spawns": [
+        {
+          "type": "demo-dan",
+          "count": 3,
+          "side": "both",
+          "delay": 0.6
+        }
+      ]
+    },
+    {
+      "at": 3100,
+      "spawns": [
+        {
+          "type": "sample-hog",
+          "count": 1,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "demo-dan",
+          "count": 2,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "left",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 3900,
+      "spawns": [
+        {
+          "type": "demo-dan",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "sample-hog",
+          "count": 2,
+          "side": "both",
+          "delay": 1
+        },
+        {
+          "type": "rat-grunt",
+          "count": 1,
+          "side": "right",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 4800,
+      "spawns": [
+        {
+          "type": "tripper-dipper",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "demo-dan",
+          "count": 1,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ],
+  "unlocks": "tripper-dipper"
+}

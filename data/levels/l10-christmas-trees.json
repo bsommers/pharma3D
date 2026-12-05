@@ -1,0 +1,210 @@
+{
+  "id": "l10-christmas-trees",
+  "title": "Christmas Tree Forest",
+  "subtitle": "Level 10: Deck the brawls",
+  "order": 10,
+  "stage": "l10-christmas-trees",
+  "music": "l10-christmas-trees",
+  "length": 6500,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "It is a forest of fake trees and real grudges. Fa la la la HA."
+    },
+    {
+      "who": "ferret-captain",
+      "text": "Captain Ferret, reporting for dueling. En garde, pharmacist."
+    }
+  ],
+  "outro": [
+    {
+      "who": "ferret-captain",
+      "text": "Touche. Tell my ferrets I was brave. And sparkly."
+    },
+    {
+      "who": "ned",
+      "text": "Breakrooms. Where hope goes on a fifteen-minute break."
+    }
+  ],
+  "props": [
+    {
+      "kind": "tree-small",
+      "x": 500,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "wreath-rack",
+      "x": 1000,
+      "z": 210,
+      "drop": "pills"
+    },
+    {
+      "kind": "tree-small",
+      "x": 1600,
+      "z": 150,
+      "drop": "coffee"
+    },
+    {
+      "kind": "wreath-rack",
+      "x": 2200,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "tree-small",
+      "x": 2800,
+      "z": 200
+    },
+    {
+      "kind": "wreath-rack",
+      "x": 3400,
+      "z": 140,
+      "drop": "cash"
+    },
+    {
+      "kind": "tree-small",
+      "x": 4000,
+      "z": 170,
+      "drop": "chicken"
+    },
+    {
+      "kind": "wreath-rack",
+      "x": 4600,
+      "z": 110,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1300,
+      "z": 200
+    },
+    {
+      "kind": "cape",
+      "x": 2600,
+      "z": 130
+    },
+    {
+      "kind": "coffee",
+      "x": 3600,
+      "z": 180
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "wreath-hurler",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "wreath-hurler",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 2300,
+      "spawns": [
+        {
+          "type": "parkway-raccoon",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "wreath-hurler",
+          "count": 2,
+          "side": "both",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 3100,
+      "spawns": [
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "wreath-hurler",
+          "count": 2,
+          "side": "right",
+          "delay": 0.8
+        },
+        {
+          "type": "rat-grunt",
+          "count": 1,
+          "side": "left",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 3900,
+      "spawns": [
+        {
+          "type": "wreath-hurler",
+          "count": 3,
+          "side": "both",
+          "delay": 0.6
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 5000,
+      "spawns": [
+        {
+          "type": "ferret-captain",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ]
+}

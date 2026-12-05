@@ -1,0 +1,119 @@
+{
+ "project": "Mams Club 3D: Ned the Pharmacist",
+ "tagline": "Godot 4 3D remake of the clubpharmacy lane brawler: same sim (parity-tested GDScript port), real 3D stages, Ned GLB + procedural toon cast",
+ "startedAt": "2026-12-05T02:31:57.977Z",
+ "phases": [
+  {
+   "id": "p1",
+   "name": "p1",
+   "status": "active"
+  },
+  {
+   "id": "p2",
+   "name": "p2",
+   "status": "active",
+   "startedAt": "2026-12-05T02:45:08.984Z"
+  },
+  {
+   "id": "p3",
+   "name": "p3",
+   "status": "pending"
+  }
+ ],
+ "agents": [
+  {
+   "id": "sim",
+   "model": "sonnet",
+   "phase": "p1",
+   "role": "code",
+   "name": "Sim port, parity and bot gate",
+   "owns": [
+    "sim/",
+    "tools/parity-dump.mjs",
+    "tests/"
+   ],
+   "desc": "Port tools/js-ref (the JS sim) to GDScript bit-exactly per ARCHITECTURE §2; parity gate vs JS traces; botplay gate >= 80% per level."
+  },
+  {
+   "id": "render-core",
+   "model": "opus",
+   "phase": "p1",
+   "role": "code",
+   "name": "3D world, camera, Ned and main loop",
+   "owns": [
+    "render/world_map.gd",
+    "render/camera_rig.gd",
+    "render/actor_view.gd",
+    "render/ned_view.gd",
+    "render/chars/ned_poses.gd",
+    "render/chars/rig.gd",
+    "render/shaders/",
+    "render/renderer.gd",
+    "scenes/"
+   ],
+   "desc": "World mapping, chase camera, Ned GLB with procedural pose overlays, toon shader and rig base, snapshot -> scene sync, main loop and input, headless shot mode. (Orchestrator-owned.)"
+  },
+  {
+   "id": "cast",
+   "model": "sonnet",
+   "phase": "p2",
+   "role": "art",
+   "name": "Procedural toon cast",
+   "owns": [
+    "render/chars/cast_heroes.gd",
+    "render/chars/cast_villains.gd",
+    "render/chars/cast_shoppers.gd",
+    "render/chars/cast_index.gd"
+   ],
+   "desc": "Build every non-Ned character (ARCHITECTURE §5; looks from clubpharmacy ARCHITECTURE §5) on render/chars/rig.gd with the toon shader; all pose names."
+  },
+  {
+   "id": "stages",
+   "model": "sonnet",
+   "phase": "p2",
+   "role": "art",
+   "name": "13 warehouse stages and props",
+   "owns": [
+    "render/stages/",
+    "render/props.gd"
+   ],
+   "desc": "One stage builder per level id plus props, pickups and projectiles meshes (ARCHITECTURE §6)."
+  },
+  {
+   "id": "ui",
+   "model": "sonnet",
+   "phase": "p2",
+   "role": "code",
+   "name": "HUD, title, menus, dialogue",
+   "owns": [
+    "ui/"
+   ],
+   "desc": "HUD, title screen with level select, pause, dialogue box, banners, results (ARCHITECTURE §7), wired to snapshots and events."
+  },
+  {
+   "id": "audio",
+   "model": "sonnet",
+   "phase": "p3",
+   "role": "code",
+   "name": "Audio port",
+   "owns": [
+    "audio/",
+    "tools/render-audio.mjs"
+   ],
+   "desc": "Pre-render clubpharmacy songs and SFX to OGG, play from sim events (ARCHITECTURE §8)."
+  },
+  {
+   "id": "qa",
+   "model": "sonnet",
+   "phase": "p3",
+   "role": "qa",
+   "name": "QA, shots and docs",
+   "owns": [
+    "docs/",
+    "README.md",
+    "tools/shots.sh"
+   ],
+   "desc": "Full-run QA on the build box: every level screenshotted with the bot playing, contact sheet, README with screenshots."
+  }
+ ]
+}

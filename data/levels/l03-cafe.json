@@ -1,0 +1,175 @@
+{
+  "id": "l03-cafe",
+  "title": "The Food Court Cafe",
+  "subtitle": "Level 3: Combo meal mayhem",
+  "order": 3,
+  "stage": "l03-cafe",
+  "music": "l03-cafe",
+  "length": 5200,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "The hot dog combo is $1.50 and my patience is $0.00."
+    },
+    {
+      "who": "combo-king",
+      "text": "I AM THE COMBO KING. Hot dog, pizza slice, and a soda. BOW."
+    }
+  ],
+  "outro": [
+    {
+      "who": "combo-king",
+      "text": "Fine. Take a free refill. Not the cola though."
+    },
+    {
+      "who": "ned",
+      "text": "Tire shop is next. That is where the rubber meets the villain."
+    }
+  ],
+  "props": [
+    {
+      "kind": "cafe-table",
+      "x": 500,
+      "z": 110,
+      "drop": "chicken"
+    },
+    {
+      "kind": "trash-can",
+      "x": 900,
+      "z": 230
+    },
+    {
+      "kind": "cafe-table",
+      "x": 1400,
+      "z": 170,
+      "drop": "coffee"
+    },
+    {
+      "kind": "vending",
+      "x": 2000,
+      "z": 90,
+      "drop": "cash"
+    },
+    {
+      "kind": "cafe-table",
+      "x": 2600,
+      "z": 200,
+      "drop": "chicken"
+    },
+    {
+      "kind": "trash-can",
+      "x": 3100,
+      "z": 120,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "coffee",
+      "x": 800,
+      "z": 160
+    },
+    {
+      "kind": "chicken",
+      "x": 1900,
+      "z": 200
+    },
+    {
+      "kind": "cash",
+      "x": 2900,
+      "z": 100
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "sample-hog",
+          "count": 1,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "cart-rammer",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2100,
+      "spawns": [
+        {
+          "type": "coughing-patient",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 2,
+          "side": "left",
+          "delay": 0.8
+        }
+      ]
+    },
+    {
+      "at": 2900,
+      "spawns": [
+        {
+          "type": "sample-hog",
+          "count": 2,
+          "side": "both",
+          "delay": 0.8
+        },
+        {
+          "type": "cart-rammer",
+          "count": 1,
+          "side": "right",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 3700,
+      "spawns": [
+        {
+          "type": "combo-king",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ]
+}

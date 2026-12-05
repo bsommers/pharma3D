@@ -1,0 +1,12 @@
+.tools/
+.godot/
+out/
+dist/
+*.tmp
+docs/swarm/LOCAL.md
+docs/swarm/prompts/
+.tracker/recording-snapshots.jsonl
+.tracker/events/
+.tracker/checks/
+.tracker/loc-history.json
+render/stages/_preview/out/

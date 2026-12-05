@@ -1,0 +1,175 @@
+{
+  "id": "l02-main-store",
+  "title": "Main Store Aisles",
+  "subtitle": "Level 2: Cart rage",
+  "order": 2,
+  "stage": "l02-main-store",
+  "music": "l02-main-store",
+  "length": 5100,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "Aisle 4 is now a toll road. Cart fees are my fees. HONK."
+    },
+    {
+      "who": "ned",
+      "text": "Carts charge in a straight line. Step out of the lane, then pounce."
+    }
+  ],
+  "outro": [
+    {
+      "who": "big-ringtail",
+      "text": "Okay okay, the raccoons are on break. Permanently."
+    },
+    {
+      "who": "ned",
+      "text": "Cafe next. I smell hot dogs and villainy."
+    }
+  ],
+  "props": [
+    {
+      "kind": "cart",
+      "x": 450,
+      "z": 100,
+      "drop": "sample"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 900,
+      "z": 200,
+      "drop": "chicken"
+    },
+    {
+      "kind": "sample-table",
+      "x": 1400,
+      "z": 130,
+      "drop": "coffee"
+    },
+    {
+      "kind": "cart",
+      "x": 2000,
+      "z": 220
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 2600,
+      "z": 90,
+      "drop": "pills"
+    },
+    {
+      "kind": "sample-table",
+      "x": 3200,
+      "z": 170,
+      "drop": "chicken"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1000,
+      "z": 150
+    },
+    {
+      "kind": "coffee",
+      "x": 2100,
+      "z": 120
+    },
+    {
+      "kind": "pills",
+      "x": 3000,
+      "z": 200
+    }
+  ],
+  "waves": [
+    {
+      "at": 450,
+      "spawns": [
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "right",
+          "delay": 0.6
+        }
+      ]
+    },
+    {
+      "at": 1300,
+      "spawns": [
+        {
+          "type": "cart-rammer",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "left",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2100,
+      "spawns": [
+        {
+          "type": "sample-hog",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        }
+      ]
+    },
+    {
+      "at": 2800,
+      "spawns": [
+        {
+          "type": "cart-rammer",
+          "count": 2,
+          "side": "both",
+          "delay": 0.8
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 3600,
+      "spawns": [
+        {
+          "type": "big-ringtail",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ]
+}

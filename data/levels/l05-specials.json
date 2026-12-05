@@ -1,0 +1,195 @@
+{
+  "id": "l05-specials",
+  "title": "Weekly Specials",
+  "subtitle": "Level 5: Buy in bulk or die trying",
+  "order": 5,
+  "stage": "l05-specials",
+  "music": "l05-specials",
+  "length": 5600,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "Mega-sale! Everything is 4 percent off, and I am 100 percent angry."
+    },
+    {
+      "who": "dumb-bunny",
+      "text": "Hi! I brought carrots. For you. You look hungry."
+    }
+  ],
+  "outro": [
+    {
+      "who": "sample-hog-supreme",
+      "text": "Burp. Okay. I am full. Of samples. Of defeat."
+    },
+    {
+      "who": "dumb-bunny",
+      "text": "Bye Ned! Eat your carrots!"
+    }
+  ],
+  "props": [
+    {
+      "kind": "sample-table",
+      "x": 500,
+      "z": 100,
+      "drop": "carrot"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 1000,
+      "z": 210,
+      "drop": "chicken"
+    },
+    {
+      "kind": "cart",
+      "x": 1500,
+      "z": 150
+    },
+    {
+      "kind": "sample-table",
+      "x": 2100,
+      "z": 90,
+      "drop": "coffee"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 2700,
+      "z": 200,
+      "drop": "pills"
+    },
+    {
+      "kind": "cart",
+      "x": 3300,
+      "z": 130,
+      "drop": "chicken"
+    },
+    {
+      "kind": "sample-table",
+      "x": 3900,
+      "z": 160,
+      "drop": "cash"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "carrot",
+      "x": 800,
+      "z": 180
+    },
+    {
+      "kind": "chicken",
+      "x": 2000,
+      "z": 200
+    },
+    {
+      "kind": "cape",
+      "x": 3100,
+      "z": 100
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "coupon-clipper",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "cart-rammer",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "bulk-buyer",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "sample-hog",
+          "count": 1,
+          "side": "left",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2200,
+      "spawns": [
+        {
+          "type": "cart-rammer",
+          "count": 2,
+          "side": "both",
+          "delay": 0.8
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 3000,
+      "spawns": [
+        {
+          "type": "bulk-buyer",
+          "count": 1,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "sample-hog",
+          "count": 2,
+          "side": "right",
+          "delay": 1
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "right",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 4100,
+      "spawns": [
+        {
+          "type": "sample-hog-supreme",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "sample-hog",
+          "count": 1,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ],
+  "npcs": [
+    {
+      "id": "dumb-bunny",
+      "x": 700,
+      "z": 40,
+      "behavior": "toss-carrots"
+    }
+  ]
+}

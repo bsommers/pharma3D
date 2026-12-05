@@ -1,0 +1,282 @@
+{
+ "generated_by": "tools/render-audio.mjs (clubpharmacy WebAudio synthesis in headless Chrome OfflineAudioContext, flavor default)",
+ "sample_rate": 44100,
+ "music_pregain": 0.5,
+ "music": {
+  "l01-pharmacy": {
+   "file": "res://audio/music/l01-pharmacy.ogg",
+   "bpm": 104,
+   "bars": 16,
+   "passes": 1,
+   "length": 36.9231,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 36.9231
+  },
+  "l02-main-store": {
+   "file": "res://audio/music/l02-main-store.ogg",
+   "bpm": 118,
+   "bars": 16,
+   "passes": 1,
+   "length": 32.5424,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 32.5424
+  },
+  "l03-cafe": {
+   "file": "res://audio/music/l03-cafe.ogg",
+   "bpm": 96,
+   "bars": 16,
+   "passes": 1,
+   "length": 40,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 40
+  },
+  "l04-tire-shop": {
+   "file": "res://audio/music/l04-tire-shop.ogg",
+   "bpm": 144,
+   "bars": 16,
+   "passes": 2,
+   "length": 53.3333,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 53.3333
+  },
+  "l05-specials": {
+   "file": "res://audio/music/l05-specials.ogg",
+   "bpm": 156,
+   "bars": 16,
+   "passes": 2,
+   "length": 49.2308,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 49.2308
+  },
+  "l06-customer-service": {
+   "file": "res://audio/music/l06-customer-service.ogg",
+   "bpm": 90,
+   "bars": 16,
+   "passes": 1,
+   "length": 42.6667,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 42.6667
+  },
+  "l07-rotisserie": {
+   "file": "res://audio/music/l07-rotisserie.ogg",
+   "bpm": 128,
+   "bars": 16,
+   "passes": 1,
+   "length": 30,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 30
+  },
+  "l08-bakery": {
+   "file": "res://audio/music/l08-bakery.ogg",
+   "bpm": 112,
+   "bars": 16,
+   "passes": 1,
+   "length": 34.2857,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 34.2857
+  },
+  "l09-product-demos": {
+   "file": "res://audio/music/l09-product-demos.ogg",
+   "bpm": 132,
+   "bars": 16,
+   "passes": 2,
+   "length": 58.1818,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 58.1818
+  },
+  "l10-christmas-trees": {
+   "file": "res://audio/music/l10-christmas-trees.ogg",
+   "bpm": 136,
+   "bars": 16,
+   "passes": 2,
+   "length": 56.4706,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 56.4706
+  },
+  "l11-breakrooms": {
+   "file": "res://audio/music/l11-breakrooms.ogg",
+   "bpm": 100,
+   "bars": 16,
+   "passes": 1,
+   "length": 38.4,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 38.4
+  },
+  "l12-bathrooms": {
+   "file": "res://audio/music/l12-bathrooms.ogg",
+   "bpm": 82,
+   "bars": 16,
+   "passes": 1,
+   "length": 46.8293,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 46.8293
+  },
+  "l13-loading-docks": {
+   "file": "res://audio/music/l13-loading-docks.ogg",
+   "bpm": 140,
+   "bars": 16,
+   "passes": 2,
+   "length": 54.8571,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 54.8571
+  },
+  "boss": {
+   "file": "res://audio/music/boss.ogg",
+   "bpm": 162,
+   "bars": 24,
+   "passes": 1,
+   "length": 35.5556,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 35.5556
+  },
+  "title": {
+   "file": "res://audio/music/title.ogg",
+   "bpm": 120,
+   "bars": 16,
+   "passes": 1,
+   "length": 32,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 32
+  },
+  "ending": {
+   "file": "res://audio/music/ending.ogg",
+   "bpm": 88,
+   "bars": 16,
+   "passes": 1,
+   "length": 43.6363,
+   "loop": true,
+   "loop_begin": 0,
+   "loop_end": 43.6363
+  }
+ },
+ "level_music": {
+  "l01-pharmacy": "l01-pharmacy",
+  "l02-main-store": "l02-main-store",
+  "l03-cafe": "l03-cafe",
+  "l04-tire-shop": "l04-tire-shop",
+  "l05-specials": "l05-specials",
+  "l06-customer-service": "l06-customer-service",
+  "l07-rotisserie": "l07-rotisserie",
+  "l08-bakery": "l08-bakery",
+  "l09-product-demos": "l09-product-demos",
+  "l10-christmas-trees": "l10-christmas-trees",
+  "l11-breakrooms": "l11-breakrooms",
+  "l12-bathrooms": "l12-bathrooms",
+  "l13-loading-docks": "l13-loading-docks",
+  "title": "title",
+  "boss": "boss",
+  "ending": "ending"
+ },
+ "sfx": {
+  "blip": "res://audio/sfx/blip.ogg",
+  "jump": "res://audio/sfx/jump.ogg",
+  "land": "res://audio/sfx/land.ogg",
+  "pickup": "res://audio/sfx/pickup.ogg",
+  "hurt": "res://audio/sfx/hurt.ogg",
+  "splash": "res://audio/sfx/splash.ogg",
+  "punchLight": "res://audio/sfx/punchLight.ogg",
+  "punchHeavy": "res://audio/sfx/punchHeavy.ogg",
+  "whiff": "res://audio/sfx/whiff.ogg",
+  "ko": "res://audio/sfx/ko.ogg",
+  "cure": "res://audio/sfx/cure.ogg",
+  "chickenBite": "res://audio/sfx/chickenBite.ogg",
+  "throw": "res://audio/sfx/throw.ogg",
+  "special": "res://audio/sfx/special.ogg",
+  "colbyWhoosh": "res://audio/sfx/colbyWhoosh.ogg",
+  "cujoBark": "res://audio/sfx/cujoBark.ogg",
+  "ringBeam": "res://audio/sfx/ringBeam.ogg",
+  "breakGlass": "res://audio/sfx/breakGlass.ogg",
+  "breakWood": "res://audio/sfx/breakWood.ogg",
+  "breakCardboard": "res://audio/sfx/breakCardboard.ogg",
+  "couponFlutter": "res://audio/sfx/couponFlutter.ogg",
+  "germSneeze": "res://audio/sfx/germSneeze.ogg",
+  "go": "res://audio/sfx/go.ogg",
+  "bossSting": "res://audio/sfx/bossSting.ogg",
+  "winFanfare": "res://audio/sfx/winFanfare.ogg",
+  "lose": "res://audio/sfx/lose.ogg",
+  "ding": "res://audio/sfx/ding.ogg",
+  "chime": "res://audio/sfx/chime.ogg"
+ },
+ "events": {
+  "hit": {
+   "key": "heavy",
+   "cases": {
+    "true": "punchHeavy"
+   },
+   "default": "punchLight"
+  },
+  "whiff": "whiff",
+  "hurt": "hurt",
+  "down": "hurt",
+  "ko": "ko",
+  "cure": "cure",
+  "pickup": "pickup",
+  "throw": "throw",
+  "special": "special",
+  "assist": {
+   "key": "id",
+   "cases": {
+    "super-colby": "colbyWhoosh",
+    "cujo": "cujoBark",
+    "kujo": "cujoBark"
+   },
+   "default": "ringBeam"
+  },
+  "jump": "jump",
+  "land": "land",
+  "go": "go",
+  "boss": "bossSting",
+  "win": "winFanfare",
+  "lose": "lose",
+  "life-lost": "lose",
+  "break": {
+   "key": "kind",
+   "cases": {
+    "glass": "breakGlass",
+    "wood": "breakWood"
+   },
+   "default": "breakCardboard"
+  },
+  "level-start": "ding",
+  "wave": "ding"
+ },
+ "silent_events": {
+  "boss-down": "music change only (back to level music)",
+  "dialogue": "no sfx in the original (PA chime is a UI cue: sfx \"chime\")"
+ },
+ "music_events": {
+  "level-start": {
+   "from": [
+    "music",
+    "levelId"
+   ]
+  },
+  "boss": {
+   "id": "boss"
+  },
+  "boss-down": {
+   "id": "$level"
+  },
+  "win": {
+   "id": "ending"
+  },
+  "lose": {
+   "id": null
+  }
+ }
+}

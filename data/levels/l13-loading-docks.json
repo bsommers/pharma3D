@@ -1,0 +1,268 @@
+{
+  "id": "l13-loading-docks",
+  "title": "Loading Docks",
+  "subtitle": "Level 13: Pete's last lane",
+  "order": 13,
+  "stage": "l13-loading-docks",
+  "music": "l13-loading-docks",
+  "length": 7200,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "You made it to the docks. My forklift made it here first. HONK HONK."
+    },
+    {
+      "who": "ned",
+      "text": "Give back the medicine, Pete. Lady Melanie needs her pills."
+    }
+  ],
+  "outro": [
+    {
+      "who": "pete",
+      "text": "My forklift... my pride... my parking spot... ow."
+    },
+    {
+      "who": "ned",
+      "text": "Shipment recovered. Let us get Lady Melanie her pills."
+    },
+    {
+      "who": "lady-melanie",
+      "text": "Oh, at last! Bless you, Ned. Now where is my coupon?"
+    }
+  ],
+  "props": [
+    {
+      "kind": "pallet",
+      "x": 500,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "crate",
+      "x": 1000,
+      "z": 210,
+      "drop": "pills"
+    },
+    {
+      "kind": "pallet",
+      "x": 1600,
+      "z": 150,
+      "drop": "coffee"
+    },
+    {
+      "kind": "crate",
+      "x": 2200,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "pallet",
+      "x": 2800,
+      "z": 200,
+      "drop": "cash"
+    },
+    {
+      "kind": "crate",
+      "x": 3400,
+      "z": 140,
+      "drop": "chicken"
+    },
+    {
+      "kind": "pallet",
+      "x": 4000,
+      "z": 170,
+      "drop": "pills"
+    },
+    {
+      "kind": "crate",
+      "x": 4700,
+      "z": 110,
+      "drop": "coffee"
+    },
+    {
+      "kind": "pallet",
+      "x": 5400,
+      "z": 190,
+      "drop": "chicken"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1300,
+      "z": 200
+    },
+    {
+      "kind": "cape",
+      "x": 2500,
+      "z": 100
+    },
+    {
+      "kind": "pills",
+      "x": 3600,
+      "z": 150
+    },
+    {
+      "kind": "chicken",
+      "x": 4400,
+      "z": 130
+    },
+    {
+      "kind": "coffee",
+      "x": 5200,
+      "z": 160
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "pallet-jockey",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "cart-rammer",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2300,
+      "spawns": [
+        {
+          "type": "bulk-buyer",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "parkway-raccoon",
+          "count": 2,
+          "side": "both",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 3100,
+      "spawns": [
+        {
+          "type": "pallet-jockey",
+          "count": 2,
+          "side": "both",
+          "delay": 0.6
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 3900,
+      "spawns": [
+        {
+          "type": "bulk-buyer",
+          "count": 1,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "cart-rammer",
+          "count": 2,
+          "side": "both",
+          "delay": 0.8
+        },
+        {
+          "type": "rat-grunt",
+          "count": 3,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 4700,
+      "spawns": [
+        {
+          "type": "pallet-jockey",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "parkway-raccoon",
+          "count": 3,
+          "side": "right",
+          "delay": 0.8
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 5700,
+      "spawns": [
+        {
+          "type": "pete",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true,
+      "dialogue": [
+        {
+          "who": "pete",
+          "text": "Hop on, rat-grunts! Let us run this pharmacist over. Paperwork later."
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "lady-melanie",
+      "x": 6700,
+      "z": 230,
+      "behavior": "idle"
+    }
+  ]
+}

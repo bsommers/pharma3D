@@ -1,0 +1,169 @@
+{
+  "id": "l01-pharmacy",
+  "title": "The Pharmacy Counter",
+  "subtitle": "Level 1: Everybody wants a refill",
+  "order": 1,
+  "stage": "l01-pharmacy",
+  "music": "l01-pharmacy",
+  "length": 4700,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "ATTENTION SHOPPERS: the pharmacy is OUT OF EVERYTHING. Stampede!"
+    },
+    {
+      "who": "ned",
+      "text": "Tip: Z hits, X jumps, C throws a prescription bag. Bags cure patients."
+    },
+    {
+      "who": "ned",
+      "text": "Tip: cured patients walk off happy. Smash crates for chicken and bags."
+    },
+    {
+      "who": "lady-melanie",
+      "text": "Young man, I have been waiting for my blood-pressure pills since breakfast."
+    }
+  ],
+  "outro": [
+    {
+      "who": "lady-melanie",
+      "text": "Lovely work, dear. Still no pills though. Sit, I will wait."
+    },
+    {
+      "who": "ned",
+      "text": "The truck is at the loading docks. Next stop: the main store."
+    }
+  ],
+  "props": [
+    {
+      "kind": "rx-counter-bin",
+      "x": 500,
+      "z": 150,
+      "drop": "chicken"
+    },
+    {
+      "kind": "crate",
+      "x": 900,
+      "z": 80,
+      "drop": "pills"
+    },
+    {
+      "kind": "rx-counter-bin",
+      "x": 1400,
+      "z": 220,
+      "drop": "sample"
+    },
+    {
+      "kind": "crate",
+      "x": 1900,
+      "z": 120,
+      "drop": "chicken"
+    },
+    {
+      "kind": "crate",
+      "x": 2500,
+      "z": 160,
+      "drop": "pills"
+    },
+    {
+      "kind": "rx-counter-bin",
+      "x": 3000,
+      "z": 100,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "sample",
+      "x": 700,
+      "z": 200
+    },
+    {
+      "kind": "chicken",
+      "x": 1700,
+      "z": 150
+    },
+    {
+      "kind": "pills",
+      "x": 2300,
+      "z": 100
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "right",
+          "delay": 0.4
+        }
+      ]
+    },
+    {
+      "at": 1500,
+      "spawns": [
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "crutch-swinger",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2400,
+      "spawns": [
+        {
+          "type": "coughing-patient",
+          "count": 1,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "right",
+          "delay": 0.4
+        }
+      ]
+    },
+    {
+      "at": 3200,
+      "spawns": [
+        {
+          "type": "line-cutter-lou",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "impatient-patient",
+          "count": 1,
+          "side": "left",
+          "delay": 2
+        }
+      ],
+      "boss": true
+    }
+  ],
+  "npcs": [
+    {
+      "id": "lady-melanie",
+      "x": 260,
+      "z": 230,
+      "behavior": "idle"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "l11-breakrooms",
+  "title": "Employee Breakrooms",
+  "subtitle": "Level 11: Fifteen minutes of fury",
+  "order": 11,
+  "stage": "l11-breakrooms",
+  "music": "l11-breakrooms",
+  "length": 6700,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "Employees on break are my favorite employees. They cannot say no."
+    },
+    {
+      "who": "break-bob",
+      "text": "I AM ON MY FIFTEEN. Fifteen minutes of RAGE, buddy."
+    }
+  ],
+  "outro": [
+    {
+      "who": "lunch-thief",
+      "text": "That was MY yogurt! ...Actually it was Dave's. Okay, goodbye."
+    },
+    {
+      "who": "ned",
+      "text": "Bathrooms are next. I brought a clothespin for my nose."
+    }
+  ],
+  "props": [
+    {
+      "kind": "vending",
+      "x": 500,
+      "z": 100,
+      "drop": "cash"
+    },
+    {
+      "kind": "cafe-table",
+      "x": 1000,
+      "z": 210,
+      "drop": "chicken"
+    },
+    {
+      "kind": "trash-can",
+      "x": 1600,
+      "z": 150
+    },
+    {
+      "kind": "vending",
+      "x": 2200,
+      "z": 100,
+      "drop": "coffee"
+    },
+    {
+      "kind": "cafe-table",
+      "x": 2800,
+      "z": 200,
+      "drop": "chicken"
+    },
+    {
+      "kind": "trash-can",
+      "x": 3400,
+      "z": 140,
+      "drop": "pills"
+    },
+    {
+      "kind": "vending",
+      "x": 4000,
+      "z": 170,
+      "drop": "chicken"
+    },
+    {
+      "kind": "crate",
+      "x": 4700,
+      "z": 110,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "coffee",
+      "x": 1200,
+      "z": 160
+    },
+    {
+      "kind": "chicken",
+      "x": 2500,
+      "z": 200
+    },
+    {
+      "kind": "pills",
+      "x": 3600,
+      "z": 100
+    },
+    {
+      "kind": "cape",
+      "x": 4300,
+      "z": 150
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "break-bob",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "break-bob",
+          "count": 1,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 2,
+          "side": "both",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 2300,
+      "spawns": [
+        {
+          "type": "break-bob",
+          "count": 3,
+          "side": "both",
+          "delay": 0.6
+        },
+        {
+          "type": "parkway-raccoon",
+          "count": 1,
+          "side": "right",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 3100,
+      "spawns": [
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "break-bob",
+          "count": 2,
+          "side": "right",
+          "delay": 0.8
+        },
+        {
+          "type": "crutch-swinger",
+          "count": 1,
+          "side": "left",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 3900,
+      "spawns": [
+        {
+          "type": "break-bob",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 1
+        },
+        {
+          "type": "sample-hog",
+          "count": 1,
+          "side": "right",
+          "delay": 2.5
+        }
+      ]
+    },
+    {
+      "at": 5200,
+      "spawns": [
+        {
+          "type": "lunch-thief",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "break-bob",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ]
+}

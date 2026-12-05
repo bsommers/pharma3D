@@ -1,0 +1,229 @@
+{
+  "id": "l12-bathrooms",
+  "title": "The Bathrooms",
+  "subtitle": "Level 12: Do not touch anything",
+  "order": 12,
+  "stage": "l12-bathrooms",
+  "music": "l12-bathrooms",
+  "length": 6900,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "Restrooms: brought to you by questionable plumbing and my best friend."
+    },
+    {
+      "who": "sam-wilner",
+      "text": "Ned, I would help but... I really do not want to go in there."
+    }
+  ],
+  "outro": [
+    {
+      "who": "waste-beast",
+      "text": "Glug... glug... I regret nothing. Flush me."
+    },
+    {
+      "who": "sam-wilner",
+      "text": "You did it! Now go wash your hands. Seriously."
+    }
+  ],
+  "props": [
+    {
+      "kind": "mop-bucket",
+      "x": 500,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "trash-can",
+      "x": 1000,
+      "z": 210
+    },
+    {
+      "kind": "mop-bucket",
+      "x": 1600,
+      "z": 150,
+      "drop": "pills"
+    },
+    {
+      "kind": "trash-can",
+      "x": 2200,
+      "z": 100,
+      "drop": "coffee"
+    },
+    {
+      "kind": "mop-bucket",
+      "x": 2800,
+      "z": 200,
+      "drop": "chicken"
+    },
+    {
+      "kind": "trash-can",
+      "x": 3400,
+      "z": 140,
+      "drop": "cash"
+    },
+    {
+      "kind": "mop-bucket",
+      "x": 4000,
+      "z": 170,
+      "drop": "chicken"
+    },
+    {
+      "kind": "trash-can",
+      "x": 4700,
+      "z": 110,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1300,
+      "z": 200
+    },
+    {
+      "kind": "cape",
+      "x": 2500,
+      "z": 100
+    },
+    {
+      "kind": "pills",
+      "x": 3600,
+      "z": 150
+    },
+    {
+      "kind": "coffee",
+      "x": 4400,
+      "z": 130
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "coughing-patient",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "parkway-raccoon",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "coughing-patient",
+          "count": 1,
+          "side": "left",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 2300,
+      "spawns": [
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "coughing-patient",
+          "count": 2,
+          "side": "both",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 3100,
+      "spawns": [
+        {
+          "type": "toilet-hat",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 1.5
+        }
+      ],
+      "dialogue": [
+        {
+          "who": "toilet-hat",
+          "text": "Behold: the hat of the throne. Kneel before the porcelain."
+        }
+      ]
+    },
+    {
+      "at": 4200,
+      "spawns": [
+        {
+          "type": "coughing-patient",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "parkway-raccoon",
+          "count": 2,
+          "side": "right",
+          "delay": 0.8
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 1,
+          "side": "both",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 5400,
+      "spawns": [
+        {
+          "type": "waste-beast",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sam-wilner",
+      "x": 250,
+      "z": 40,
+      "behavior": "idle"
+    }
+  ]
+}

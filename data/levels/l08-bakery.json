@@ -1,0 +1,210 @@
+{
+  "id": "l08-bakery",
+  "title": "In-Store Bakery",
+  "subtitle": "Level 8: Half-baked ideas",
+  "order": 8,
+  "stage": "l08-bakery",
+  "music": "l08-bakery",
+  "length": 6200,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "The bakery has a sheet cake the size of a loveseat. I licked it first."
+    },
+    {
+      "who": "cake-colossus",
+      "text": "I AM CAKE. I AM LAYERS. I AM... a little dry."
+    }
+  ],
+  "outro": [
+    {
+      "who": "cake-colossus",
+      "text": "Crumbs... crumbs of defeat. Pass the milk."
+    },
+    {
+      "who": "ned",
+      "text": "Product demos next. Free samples? Not on my watch."
+    }
+  ],
+  "props": [
+    {
+      "kind": "cake-stand",
+      "x": 500,
+      "z": 110,
+      "drop": "chicken"
+    },
+    {
+      "kind": "crate",
+      "x": 1000,
+      "z": 200,
+      "drop": "pills"
+    },
+    {
+      "kind": "cake-stand",
+      "x": 1600,
+      "z": 150,
+      "drop": "coffee"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 2200,
+      "z": 90
+    },
+    {
+      "kind": "cake-stand",
+      "x": 2800,
+      "z": 210,
+      "drop": "chicken"
+    },
+    {
+      "kind": "crate",
+      "x": 3400,
+      "z": 130,
+      "drop": "cash"
+    },
+    {
+      "kind": "cake-stand",
+      "x": 4000,
+      "z": 170,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1300,
+      "z": 160
+    },
+    {
+      "kind": "coffee",
+      "x": 2500,
+      "z": 200
+    },
+    {
+      "kind": "pills",
+      "x": 3700,
+      "z": 100
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "flour-flinger",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "impatient-patient",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "sample-hog",
+          "count": 1,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "flour-flinger",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        },
+        {
+          "type": "rat-grunt",
+          "count": 1,
+          "side": "right",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 2300,
+      "spawns": [
+        {
+          "type": "flour-flinger",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "left",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 3100,
+      "spawns": [
+        {
+          "type": "sample-hog",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "flour-flinger",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 3900,
+      "spawns": [
+        {
+          "type": "flour-flinger",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "right",
+          "delay": 1
+        },
+        {
+          "type": "cart-rammer",
+          "count": 1,
+          "side": "right",
+          "delay": 2.5
+        }
+      ]
+    },
+    {
+      "at": 4700,
+      "spawns": [
+        {
+          "type": "cake-colossus",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "flour-flinger",
+          "count": 1,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ]
+}

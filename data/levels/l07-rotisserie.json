@@ -1,0 +1,187 @@
+{
+  "id": "l07-rotisserie",
+  "title": "Rotisserie Chicken Stand",
+  "subtitle": "Level 7: Fox in the hen house",
+  "order": 7,
+  "stage": "l07-rotisserie",
+  "music": "l07-rotisserie",
+  "length": 6000,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "Chickens: $4.99. Fox: on retainer. Cluck cluck, loser."
+    },
+    {
+      "who": "fox",
+      "text": "I am just here for the chickens. And, you know, crime."
+    }
+  ],
+  "outro": [
+    {
+      "who": "fox",
+      "text": "Ow. Fine. I will go steal from a different warehouse club."
+    },
+    {
+      "who": "ned",
+      "text": "Bakery next. Please let there be no villains in the dough."
+    }
+  ],
+  "props": [
+    {
+      "kind": "chicken-warmer",
+      "x": 500,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "cart",
+      "x": 1000,
+      "z": 210
+    },
+    {
+      "kind": "chicken-warmer",
+      "x": 1600,
+      "z": 160,
+      "drop": "chicken"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 2200,
+      "z": 100,
+      "drop": "pills"
+    },
+    {
+      "kind": "chicken-warmer",
+      "x": 2800,
+      "z": 200,
+      "drop": "chicken"
+    },
+    {
+      "kind": "cart",
+      "x": 3400,
+      "z": 140,
+      "drop": "coffee"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 4000,
+      "z": 180,
+      "drop": "cash"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "coffee",
+      "x": 900,
+      "z": 140
+    },
+    {
+      "kind": "chicken",
+      "x": 2400,
+      "z": 100
+    },
+    {
+      "kind": "cape",
+      "x": 3600,
+      "z": 200
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "rat-grunt",
+          "count": 3,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "parkway-raccoon",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 1400,
+      "spawns": [
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 1,
+          "side": "left",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2300,
+      "spawns": [
+        {
+          "type": "parkway-raccoon",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 3100,
+      "spawns": [
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 2,
+          "side": "right",
+          "delay": 0.8
+        },
+        {
+          "type": "parkway-raccoon",
+          "count": 1,
+          "side": "left",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 4500,
+      "spawns": [
+        {
+          "type": "fox",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ]
+}

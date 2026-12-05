@@ -1,0 +1,212 @@
+{
+  "id": "l06-customer-service",
+  "title": "Customer Service Desk",
+  "subtitle": "Level 6: No receipt, no refund",
+  "order": 6,
+  "stage": "l06-customer-service",
+  "music": "l06-customer-service",
+  "length": 5900,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "Customer Service is closed. Please hold. Forever."
+    },
+    {
+      "who": "sam-wilner",
+      "text": "Ned! These people want refunds on a thing they ate in 2019."
+    }
+  ],
+  "outro": [
+    {
+      "who": "return-ranter",
+      "text": "Fine, KEEP your store credit. I never wanted it anyway."
+    },
+    {
+      "who": "sam-wilner",
+      "text": "You are the best, Ned. Do not tell the manager I said that."
+    }
+  ],
+  "props": [
+    {
+      "kind": "shelf-endcap",
+      "x": 500,
+      "z": 120,
+      "drop": "chicken"
+    },
+    {
+      "kind": "cart",
+      "x": 1000,
+      "z": 200,
+      "drop": "coffee"
+    },
+    {
+      "kind": "trash-can",
+      "x": 1500,
+      "z": 90
+    },
+    {
+      "kind": "display-tv",
+      "x": 2100,
+      "z": 170,
+      "drop": "pills"
+    },
+    {
+      "kind": "shelf-endcap",
+      "x": 2700,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "cart",
+      "x": 3300,
+      "z": 210,
+      "drop": "cash"
+    },
+    {
+      "kind": "display-tv",
+      "x": 3900,
+      "z": 140,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1200,
+      "z": 150
+    },
+    {
+      "kind": "coffee",
+      "x": 2400,
+      "z": 200
+    },
+    {
+      "kind": "pills",
+      "x": 3500,
+      "z": 120
+    }
+  ],
+  "waves": [
+    {
+      "at": 500,
+      "spawns": [
+        {
+          "type": "impatient-patient",
+          "count": 3,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "crutch-swinger",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 1300,
+      "spawns": [
+        {
+          "type": "coughing-patient",
+          "count": 2,
+          "side": "both",
+          "delay": 0.8
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "left",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2200,
+      "spawns": [
+        {
+          "type": "crutch-swinger",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 3000,
+      "spawns": [
+        {
+          "type": "coupon-clipper",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "coughing-patient",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 3700,
+      "spawns": [
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "left",
+          "delay": 0.4
+        },
+        {
+          "type": "crutch-swinger",
+          "count": 1,
+          "side": "right",
+          "delay": 1
+        },
+        {
+          "type": "coupon-clipper",
+          "count": 1,
+          "side": "right",
+          "delay": 2
+        }
+      ]
+    },
+    {
+      "at": 4400,
+      "spawns": [
+        {
+          "type": "return-ranter",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "impatient-patient",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sam-wilner",
+      "x": 250,
+      "z": 40,
+      "behavior": "idle"
+    }
+  ]
+}

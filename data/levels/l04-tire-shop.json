@@ -1,0 +1,180 @@
+{
+  "id": "l04-tire-shop",
+  "title": "Tire Shop",
+  "subtitle": "Level 4: Kujo, Cujo's evil twin",
+  "order": 4,
+  "stage": "l04-tire-shop",
+  "music": "l04-tire-shop",
+  "length": 5300,
+  "playerStart": {
+    "x": 120,
+    "z": 150
+  },
+  "intro": [
+    {
+      "who": "pete",
+      "text": "Tire shop, tire shop, nobody leaves with four matching tires."
+    },
+    {
+      "who": "kujo",
+      "text": "Brother Cujo went soft. I went HARD. Rotate THIS."
+    }
+  ],
+  "outro": [
+    {
+      "who": "kujo",
+      "text": "Okay... I was only cranky. Torque specs are a lot."
+    },
+    {
+      "who": "cujo",
+      "text": "WOOF. (Translation: I will help you, Ned.)"
+    },
+    {
+      "who": "ned",
+      "text": "Cujo joins up! Press B or U when the assist meter is full."
+    }
+  ],
+  "props": [
+    {
+      "kind": "tire-stack",
+      "x": 450,
+      "z": 100,
+      "drop": "chicken"
+    },
+    {
+      "kind": "pallet",
+      "x": 900,
+      "z": 220
+    },
+    {
+      "kind": "tire-stack",
+      "x": 1500,
+      "z": 150,
+      "drop": "pills"
+    },
+    {
+      "kind": "crate",
+      "x": 2000,
+      "z": 90,
+      "drop": "coffee"
+    },
+    {
+      "kind": "tire-stack",
+      "x": 2700,
+      "z": 200,
+      "drop": "chicken"
+    },
+    {
+      "kind": "pallet",
+      "x": 3300,
+      "z": 130,
+      "drop": "carrot"
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "chicken",
+      "x": 1100,
+      "z": 200
+    },
+    {
+      "kind": "cape",
+      "x": 2300,
+      "z": 150
+    },
+    {
+      "kind": "pills",
+      "x": 3000,
+      "z": 100
+    }
+  ],
+  "waves": [
+    {
+      "at": 450,
+      "spawns": [
+        {
+          "type": "lug-nut-larry",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 0.6
+        }
+      ]
+    },
+    {
+      "at": 1300,
+      "spawns": [
+        {
+          "type": "fencing-ferret",
+          "count": 1,
+          "side": "right",
+          "delay": 0.4
+        },
+        {
+          "type": "lug-nut-larry",
+          "count": 1,
+          "side": "left",
+          "delay": 1
+        }
+      ]
+    },
+    {
+      "at": 2100,
+      "spawns": [
+        {
+          "type": "parkway-raccoon",
+          "count": 2,
+          "side": "both",
+          "delay": 0.4
+        },
+        {
+          "type": "rat-grunt",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 2900,
+      "spawns": [
+        {
+          "type": "lug-nut-larry",
+          "count": 2,
+          "side": "both",
+          "delay": 0.8
+        },
+        {
+          "type": "fencing-ferret",
+          "count": 1,
+          "side": "right",
+          "delay": 1.5
+        }
+      ]
+    },
+    {
+      "at": 3800,
+      "spawns": [
+        {
+          "type": "kujo",
+          "count": 1,
+          "side": "right",
+          "delay": 0
+        },
+        {
+          "type": "rat-grunt",
+          "count": 2,
+          "side": "left",
+          "delay": 3
+        }
+      ],
+      "boss": true
+    }
+  ],
+  "unlocks": "cujo"
+}
