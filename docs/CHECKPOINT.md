@@ -15,9 +15,9 @@
 - GLB lives at assets/chars/ned/ned_animated.glb (was misplaced at root; fixed).
 
 ## In flight
-- nothing running.
+- nothing. 2026-12-05: pushed to github.com/bsommers/pharma3D (public, branch master; push as gh account bsommers, then switch back). README + docs/screenshots/ committed (4989936).
 
-## Next
-- Committed c367c18 + 86de2ff (pillars slimmed, 3D title backdrop). 2026-12-05: launched windowed for the user to play (`tools/godot.sh --path .`, Vulkan Forward+).
+## Next (optional, none requested)
 1. Listen-test audio; collect the user's playtest feedback.
-2. qa agent (p3): contact sheet, README, docs. No remote yet.
+2. More README shots with enemies on screen (L01/L03/L07 caught between waves).
+3. Pull the 4 dirty game clones (cheesemageddon, colbdysseus, pawedracer, pawgger2) once their local work is sorted.
